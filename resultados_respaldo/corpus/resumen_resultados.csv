@@ -1,0 +1,188 @@
+﻿seccion,concepto,valor,unidad,nota,fuente
+0. Corpus y conteo,Textos academico,24,textos,,datos/reporte_textos.csv
+0. Corpus y conteo,Palabras academico,149007,palabras,,
+0. Corpus y conteo,Letras academico,779220,letras,,
+0. Corpus y conteo,Textos informal,24,textos,,datos/reporte_textos.csv
+0. Corpus y conteo,Palabras informal,48539,palabras,,
+0. Corpus y conteo,Letras informal,222584,letras,,
+0. Corpus y conteo,Letras totales,1001804,letras,,
+0. Corpus y conteo,Pares totales,804258,pares,,
+0. Corpus y conteo,Combinación de mitades,0.5 académico + 0.5 informal,,cada mitad pesa 50% aunque tenga distinto número de letras,
+0. Corpus y conteo,Frecuencia letra E,13.400055,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra A,12.139851,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra O,9.224781,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra S,7.632657,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra I,7.062271,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra N,7.027416,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra R,6.279044,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra L,5.444016,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra C,4.844494,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia letra D,4.825306,%,,datos/letras.csv
+0. Corpus y conteo,Frecuencia par DE,2.911762,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par EN,2.858818,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par ES,2.736186,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par LA,1.996774,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par OS,1.985182,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par ON,1.975521,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par ER,1.838143,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par AS,1.712322,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par UE,1.622473,%,,datos/pares.csv
+0. Corpus y conteo,Frecuencia par CO,1.554173,%,,datos/pares.csv
+0. Corpus y conteo,"Pares de la misma letra (ll, rr, ee...)",0.716399,% de los pares,castigo 3 por la regla presentada; cuestan igual en cualquier teclado,
+1. Líneas base,QWERTY latino,2.810836,esfuerzo,,resultados/meta_exito.json
+1. Líneas base,Dvorak (mejor de 24 formas),1.948281,esfuerzo,"huecos 0,1,2,20 = ÑVZW; -30.7% vs QWERTY",
+1. Líneas base,Colemak,2.125429,esfuerzo,-24.4% vs QWERTY,
+1. Líneas base,80% de QWERTY,2.248669,esfuerzo,,
+1. Líneas base,Meta de éxito (el más exigente de los tres),1.948281,esfuerzo,criterio presentado: debajo de Dvorak y Colemak y 20% menos que QWERTY,
+1. Líneas base,QWERTY peor que Dvorak y Colemak,sí,,indicio de que la función mide razonablemente,
+1. Líneas base,"Azar 30 x 1,000,000: mediana",1.97883,esfuerzo,,resultados/azar/resumen.json
+1. Líneas base,"Azar 30 x 1,000,000: mínimo",1.883197,esfuerzo,,resultados/azar/resumen.json
+1. Líneas base,"Azar 30 x 1,000,000: máximo",2.04149,esfuerzo,,resultados/azar/resumen.json
+1. Líneas base,"Azar 30 x 1,000,000: Q1",1.958603,esfuerzo,,resultados/azar/resumen.json
+1. Líneas base,"Azar 30 x 1,000,000: Q3",1.993831,esfuerzo,,resultados/azar/resumen.json
+1. Líneas base,Azar: tiempo total,20.066746,segundos,,
+2. Genético base,Configuración,"población 1000, 1000 generaciones, cruce 0.8, mutación 0.1, torneo 3, élites 2",,,resultados/genetico/base/resumen.json
+2. Genético base,Evaluaciones por corrida,999000,evaluaciones,,
+2. Genético base,Corridas,30,corridas,semillas 2000 a 2029,
+2. Genético base,Mediana,1.634561,esfuerzo,,
+2. Genético base,Mínimo,1.619131,esfuerzo,,
+2. Genético base,Máximo,1.663227,esfuerzo,,
+2. Genético base,Q1,1.627741,esfuerzo,,
+2. Genético base,Q3,1.64093,esfuerzo,,
+2. Genético base,Mediana contra QWERTY,-41.847868,%,,
+2. Genético base,Mediana contra Dvorak,-16.102372,%,,
+2. Genético base,Mediana contra Colemak,-23.094991,%,,
+2. Genético base,Tasa de éxito,100.0,% de corridas,,
+2. Genético base,¿La mediana cumple el criterio?,sí,,,
+2. Genético base,Tiempo total (30 corridas),19.284396,segundos,,
+2. Genético base,Última generación que mejoró (mediana),77,generación,"máximo 168; después ya no mejora (riesgo de diversidad, lámina 13)",
+3. Barrido y reinicio parcial,base: mediana,1.634561,esfuerzo,configuración base,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,base: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,mutacion_05: mediana,1.639264,esfuerzo,Mann-Whitney contra base p = 0.641,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,mutacion_05: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,mutacion_20: mediana,1.633037,esfuerzo,Mann-Whitney contra base p = 0.267,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,mutacion_20: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,cruce_60: mediana,1.635058,esfuerzo,Mann-Whitney contra base p = 0.723,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,cruce_60: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,cruce_100: mediana,1.632853,esfuerzo,Mann-Whitney contra base p = 0.233,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,cruce_100: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,torneo_2: mediana,1.634231,esfuerzo,Mann-Whitney contra base p = 0.554,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,torneo_2: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,torneo_5: mediana,1.638502,esfuerzo,Mann-Whitney contra base p = 0.473,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,torneo_5: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,reinicio_parcial: mediana,1.634561,esfuerzo,Mann-Whitney contra base p = 1,resultados/genetico/barrido.csv
+3. Barrido y reinicio parcial,reinicio_parcial: tasa de éxito,100.0,%,,
+3. Barrido y reinicio parcial,Reinicio: reinicios por corrida,17 a 18,reinicios,si pasan 50 generaciones sin mejorar se reemplaza el 50% peor (élites conservadas),
+3. Barrido y reinicio parcial,Reinicio: corridas que mejoraron vs base (misma semilla),0,de 30,,
+3. Barrido y reinicio parcial,Reinicio: corridas que empeoraron vs base (misma semilla),0,de 30,,
+4. Instancia chica (8 letras),Letras,A E I L N O R S,,"las 8 más frecuentes, en sus 8 posiciones de QWERTY",resultados/chica/resumen.json
+4. Instancia chica (8 letras),Teclados posibles (fuerza bruta),40320,teclados,,
+4. Instancia chica (8 letras),Óptimo de la fuerza bruta,2.304457,esfuerzo,1 teclado(s) con ese valor,
+4. Instancia chica (8 letras),Presupuesto del genético chico,2450,evaluaciones,6.1% del espacio,
+4. Instancia chica (8 letras),Genético encontró el óptimo,23,de 30,,
+4. Instancia chica (8 letras),Azar (mismo presupuesto) encontró el óptimo,4,de 30,se esperaba 5.9%,
+5. GPU (CUDA),GPU,NVIDIA GeForce RTX 4080 SUPER,,,resultados/gpu/comparacion.json
+5. GPU (CUDA),Teclados idénticos GPU vs CPU,"100,000 de 100,000",,con dmul_rn (sin FMA) para que redondee igual que la CPU,
+5. GPU (CUDA),Diferencia máxima GPU vs CPU,0.0,esfuerzo,,
+5. GPU (CUDA),100 teclados: CPU 1 núcleo,0.0482,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),100 teclados: CPU 12 núcleos,0.0174,ms,,
+5. GPU (CUDA),100 teclados: GPU solo cálculo,0.1362,ms,,
+5. GPU (CUDA),100 teclados: GPU con copias,0.2185,ms,,
+5. GPU (CUDA),100 teclados: speedup GPU vs 1 núcleo,0.3538,veces,,
+5. GPU (CUDA),100 teclados: speedup GPU vs 12 núcleos,0.1277,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),100 teclados: speedup GPU con copias vs 12 núcleos,0.0796,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"1,000 teclados: CPU 1 núcleo",0.4738,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"1,000 teclados: CPU 12 núcleos",0.0363,ms,,
+5. GPU (CUDA),"1,000 teclados: GPU solo cálculo",0.1334,ms,,
+5. GPU (CUDA),"1,000 teclados: GPU con copias",0.3513,ms,,
+5. GPU (CUDA),"1,000 teclados: speedup GPU vs 1 núcleo",3.5513,veces,,
+5. GPU (CUDA),"1,000 teclados: speedup GPU vs 12 núcleos",0.2721,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"1,000 teclados: speedup GPU con copias vs 12 núcleos",0.1033,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"10,000 teclados: CPU 1 núcleo",4.7853,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"10,000 teclados: CPU 12 núcleos",0.421,ms,,
+5. GPU (CUDA),"10,000 teclados: GPU solo cálculo",0.1362,ms,,
+5. GPU (CUDA),"10,000 teclados: GPU con copias",0.6741,ms,,
+5. GPU (CUDA),"10,000 teclados: speedup GPU vs 1 núcleo",35.1344,veces,,
+5. GPU (CUDA),"10,000 teclados: speedup GPU vs 12 núcleos",3.091,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"10,000 teclados: speedup GPU con copias vs 12 núcleos",0.6246,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"100,000 teclados: CPU 1 núcleo",45.6357,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"100,000 teclados: CPU 12 núcleos",2.4394,ms,,
+5. GPU (CUDA),"100,000 teclados: GPU solo cálculo",1.3764,ms,,
+5. GPU (CUDA),"100,000 teclados: GPU con copias",4.737,ms,,
+5. GPU (CUDA),"100,000 teclados: speedup GPU vs 1 núcleo",33.1558,veces,,
+5. GPU (CUDA),"100,000 teclados: speedup GPU vs 12 núcleos",1.7723,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"100,000 teclados: speedup GPU con copias vs 12 núcleos",0.515,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"Contando las copias, ¿quién gana?","la CPU de 12 núcleos, en todos los tamaños medidos",,"tamaños medidos: 100, 1,000, 10,000, 100,000; GPU con copias entre 0.08x y 0.62x",
+6. Pruebas estadísticas,Genético vs azar: Mann-Whitney U,0.0,,un lado: genético < azar,resultados/estadistica.json
+6. Pruebas estadísticas,Genético vs azar: p,1.5e-11,,significativo,
+6. Pruebas estadísticas,Genético vs QWERTY: corridas por debajo,30,de 30,,
+6. Pruebas estadísticas,Genético vs QWERTY: Wilcoxon p,8.59e-07,,,
+6. Pruebas estadísticas,Genético vs QWERTY: prueba de signos p,9.31e-10,,,
+6. Pruebas estadísticas,Genético vs Dvorak: corridas por debajo,30,de 30,,
+6. Pruebas estadísticas,Genético vs Dvorak: Wilcoxon p,8.59e-07,,,
+6. Pruebas estadísticas,Genético vs Dvorak: prueba de signos p,9.31e-10,,,
+6. Pruebas estadísticas,Genético vs Colemak: corridas por debajo,30,de 30,,
+6. Pruebas estadísticas,Genético vs Colemak: Wilcoxon p,8.59e-07,,,
+6. Pruebas estadísticas,Genético vs Colemak: prueba de signos p,9.31e-10,,,
+6. Pruebas estadísticas,Genético vs 80% de QWERTY: corridas por debajo,30,de 30,,
+6. Pruebas estadísticas,Genético vs 80% de QWERTY: Wilcoxon p,8.59e-07,,,
+6. Pruebas estadísticas,Genético vs 80% de QWERTY: prueba de signos p,9.31e-10,,,
+7. Estabilidad y remuestreo,combinado: textos y letras,"48 textos, 1,001,804 letras",,,resultados/estabilidad.npz
+7. Estabilidad y remuestreo,combinado: cambio en letras sin el último texto,0.021869,puntos porcentuales,cuánto mueve las frecuencias de letras agregar el último texto (mediana de 20 órdenes),
+7. Estabilidad y remuestreo,combinado: cambio en pares sin el último texto,0.245373,%,,
+7. Estabilidad y remuestreo,combinado: cambio en pares con la mitad de los textos,1.980554,%,,
+7. Estabilidad y remuestreo,academico: textos y letras,"24 textos, 779,220 letras",,,resultados/estabilidad.npz
+7. Estabilidad y remuestreo,academico: cambio en letras sin el último texto,0.045261,puntos porcentuales,cuánto mueve las frecuencias de letras agregar el último texto (mediana de 20 órdenes),
+7. Estabilidad y remuestreo,academico: cambio en pares sin el último texto,0.478124,%,,
+7. Estabilidad y remuestreo,academico: cambio en pares con la mitad de los textos,2.68257,%,,
+7. Estabilidad y remuestreo,informal: textos y letras,"24 textos, 222,584 letras",,,resultados/estabilidad.npz
+7. Estabilidad y remuestreo,informal: cambio en letras sin el último texto,0.033847,puntos porcentuales,cuánto mueve las frecuencias de letras agregar el último texto (mediana de 20 órdenes),
+7. Estabilidad y remuestreo,informal: cambio en pares sin el último texto,0.376674,%,,
+7. Estabilidad y remuestreo,informal: cambio en pares con la mitad de los textos,2.66643,%,,
+7. Estabilidad y remuestreo,Ojo con la gráfica,cada grupo se compara contra su propio total,,por eso siempre termina en 0; el remuestreo es la prueba más fuerte,
+7. Estabilidad y remuestreo,Remuestreo solo_informal: QWERTY peor que Dvorak y Colemak,100.0,% de 200,,resultados/remuestreo.json
+7. Estabilidad y remuestreo,Remuestreo solo_informal: Dvorak mejor que Colemak,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo solo_informal: teclado de la corrida mediana cumple la meta,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo solo_informal: teclado ganador cumple la meta,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo solo_informal: peor margen del teclado mediano vs meta,-15.889572,%,negativo = por debajo de la meta (bien),
+7. Estabilidad y remuestreo,Remuestreo solo_informal: rango 95% de la meta,1.9423 a 1.9546,esfuerzo,,
+7. Estabilidad y remuestreo,Remuestreo ambas: QWERTY peor que Dvorak y Colemak,100.0,% de 200,,resultados/remuestreo.json
+7. Estabilidad y remuestreo,Remuestreo ambas: Dvorak mejor que Colemak,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo ambas: teclado de la corrida mediana cumple la meta,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo ambas: teclado ganador cumple la meta,100.0,% de 200,,
+7. Estabilidad y remuestreo,Remuestreo ambas: peor margen del teclado mediano vs meta,-15.786385,%,negativo = por debajo de la meta (bien),
+7. Estabilidad y remuestreo,Remuestreo ambas: rango 95% de la meta,1.9407 a 1.9557,esfuerzo,,
+7. Estabilidad y remuestreo,Conclusión,alcanza para las conclusiones,,letras estables; pares informales todavía se mueven un poco; más informal = trabajo futuro,
+8. Revisión de textos,Total de ß,0,,,datos/reporte_textos.csv
+8. Revisión de textos,Total de ligaduras,0,,,datos/reporte_textos.csv
+8. Revisión de textos,Total de guiones invisibles,0,,,datos/reporte_textos.csv
+8. Revisión de textos,Total de renglones en inglés,0,,,datos/reporte_textos.csv
+8. Revisión de textos,Total de párrafos de referencias,0,,,datos/reporte_textos.csv
+8. Revisión de textos,Total de renglones de tabla,3,,máximo en un texto: 2 (MEX_2021_DIG_B_019.txt),datos/reporte_textos.csv
+8. Revisión de textos,Total de renglones repetidos,28,,máximo en un texto: 14 (MEX_2010_ACA_B_012.txt),datos/reporte_textos.csv
+8. Revisión de textos,Texto más distinto a su mitad,MEX_2025_DIG_B_023.txt,,letra E difiere 1.95 puntos; normal en textos cortos,
+8. Revisión de textos,Frases de 12 palabras repetidas entre archivos,0,,0 = no hay textos duplicados,
+8. Revisión de textos,'que' en academico,2.511291,% de las palabras,,
+8. Revisión de textos,'q' o 'k' sueltas en academico,22,palabras,,
+8. Revisión de textos,'que' en informal,4.24195,% de las palabras,explica por qué la Q sale alta,
+8. Revisión de textos,'q' o 'k' sueltas en informal,0,palabras,,
+9. Teclado ganador vs QWERTY,Teclado ganador (fila de arriba),F L P D M X Q Y H Ñ,,"corrida 1, semilla 2000",resultados/genetico/base/
+9. Teclado ganador vs QWERTY,Teclado ganador (fila central),T R N C S A O I E U,,,
+9. Teclado ganador vs QWERTY,Teclado ganador (fila de abajo),Z J B V G K W,,,
+9. Teclado ganador vs QWERTY,Esfuerzo del ganador,1.619131,esfuerzo,-42.4% vs QWERTY,
+9. Teclado ganador vs QWERTY,fila central: QWERTY,33.192748,%,,
+9. Teclado ganador vs QWERTY,fila central: ganador,76.115561,%,,
+9. Teclado ganador vs QWERTY,fila de arriba: QWERTY,49.181318,%,,
+9. Teclado ganador vs QWERTY,fila de arriba: ganador,19.764987,%,,
+9. Teclado ganador vs QWERTY,fila de abajo: QWERTY,17.625934,%,,
+9. Teclado ganador vs QWERTY,fila de abajo: ganador,4.119452,%,,
+9. Teclado ganador vs QWERTY,meñique: QWERTY,16.36534,%,,
+9. Teclado ganador vs QWERTY,meñique: ganador,9.773068,%,,
+9. Teclado ganador vs QWERTY,pares con manos alternadas: QWERTY,51.48001,%,,
+9. Teclado ganador vs QWERTY,pares con manos alternadas: ganador,79.35223,%,,
+9. Teclado ganador vs QWERTY,pares misma mano dedos distintos: QWERTY,38.216338,%,,
+9. Teclado ganador vs QWERTY,pares misma mano dedos distintos: ganador,19.187424,%,,
+9. Teclado ganador vs QWERTY,pares con el mismo dedo: QWERTY,10.303652,%,,
+9. Teclado ganador vs QWERTY,pares con el mismo dedo: ganador,1.460346,%,,
+9. Teclado ganador vs QWERTY,Fila central más repetida en las 30 corridas,A C E I N O R S T U,,en 12 de 30 corridas,
+9. Teclado ganador vs QWERTY,Idea del ganador,"vocales en la mano derecha, consonantes comunes en la izquierda",,"el español alterna consonante y vocal, así que las manos se turnan",

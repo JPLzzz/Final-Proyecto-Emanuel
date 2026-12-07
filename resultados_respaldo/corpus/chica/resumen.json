@@ -1,0 +1,440 @@
+{
+  "letras": [
+    "A",
+    "E",
+    "I",
+    "L",
+    "N",
+    "O",
+    "R",
+    "S"
+  ],
+  "posiciones": [
+    10,
+    2,
+    7,
+    18,
+    25,
+    8,
+    3,
+    11
+  ],
+  "teclados_posibles": 40320,
+  "optimo": 2.3044571066836848,
+  "empates_en_optimo": 1,
+  "pos_optimo": [
+    7,
+    24,
+    22,
+    12,
+    18,
+    13,
+    14,
+    15,
+    25,
+    16,
+    17,
+    3,
+    26,
+    11,
+    19,
+    8,
+    9,
+    0,
+    10,
+    2,
+    4,
+    6,
+    23,
+    1,
+    21,
+    5,
+    20
+  ],
+  "letras_por_posicion_optimo": "QWSLTYUAOPRNDFGHJKEÑZXCVBIM",
+  "qwerty": 2.81083635194297,
+  "genetico": {
+    "configuracion": {
+      "poblacion": 50,
+      "generaciones": 50,
+      "cruce": 0.8,
+      "mutacion": 0.1,
+      "torneo": 3,
+      "elites": 2
+    },
+    "presupuesto": 2450,
+    "pct_del_espacio": 6.076388888888889,
+    "encontro_optimo": 23,
+    "corridas": 30,
+    "detalle": [
+      {
+        "semilla": 3000,
+        "esfuerzo": 2.3857805216173626,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 262,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3001,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1123,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3002,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 568,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3003,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 871,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3004,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 424,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3005,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1007,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3006,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 583,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3007,
+        "esfuerzo": 2.3864706793321986,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 1021,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3008,
+        "esfuerzo": 2.3857805216173626,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 518,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3009,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1525,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3010,
+        "esfuerzo": 2.3808529719877964,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 347,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3011,
+        "esfuerzo": 2.3082571661228712,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 304,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3012,
+        "esfuerzo": 2.3082571661228712,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 464,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3013,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1545,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3014,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 529,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3015,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 422,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3016,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 981,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3017,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1450,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3018,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 360,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3019,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 547,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3020,
+        "esfuerzo": 2.3082571661228712,
+        "encontro_optimo": false,
+        "evaluacion_del_mejor": 557,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3021,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 485,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3022,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 813,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3023,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 573,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3024,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 396,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3025,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1337,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3026,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1964,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3027,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 970,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3028,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 1155,
+        "evaluaciones": 2450
+      },
+      {
+        "semilla": 3029,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true,
+        "evaluacion_del_mejor": 534,
+        "evaluaciones": 2450
+      }
+    ]
+  },
+  "azar": {
+    "presupuesto": 2450,
+    "encontro_optimo": 4,
+    "corridas": 30,
+    "probabilidad_teorica": 0.05895530428504958,
+    "detalle": [
+      {
+        "semilla": 4000,
+        "esfuerzo": 2.3082571661228712,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4001,
+        "esfuerzo": 2.3119632224873623,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4002,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true
+      },
+      {
+        "semilla": 4003,
+        "esfuerzo": 2.317704679197692,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4004,
+        "esfuerzo": 2.324667329146269,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4005,
+        "esfuerzo": 2.312875154671807,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4006,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true
+      },
+      {
+        "semilla": 4007,
+        "esfuerzo": 2.3139046197585054,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4008,
+        "esfuerzo": 2.32119138207759,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4009,
+        "esfuerzo": 2.3139046197585054,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4010,
+        "esfuerzo": 2.315450959541017,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4011,
+        "esfuerzo": 2.321781789832839,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4012,
+        "esfuerzo": 2.3082571661228712,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4013,
+        "esfuerzo": 2.310832970992081,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4014,
+        "esfuerzo": 2.32119138207759,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4015,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true
+      },
+      {
+        "semilla": 4016,
+        "esfuerzo": 2.3044571066836848,
+        "encontro_optimo": true
+      },
+      {
+        "semilla": 4017,
+        "esfuerzo": 2.33411484222109,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4018,
+        "esfuerzo": 2.310832970992081,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4019,
+        "esfuerzo": 2.319634948647408,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4020,
+        "esfuerzo": 2.3119632224873623,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4021,
+        "esfuerzo": 2.3198403925616953,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4022,
+        "esfuerzo": 2.3297243750266547,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4023,
+        "esfuerzo": 2.3272431340154793,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4024,
+        "esfuerzo": 2.3324947960155527,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4025,
+        "esfuerzo": 2.3275121187217414,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4026,
+        "esfuerzo": 2.3224161974309054,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4027,
+        "esfuerzo": 2.3123342767580177,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4028,
+        "esfuerzo": 2.324667329146269,
+        "encontro_optimo": false
+      },
+      {
+        "semilla": 4029,
+        "esfuerzo": 2.315450959541017,
+        "encontro_optimo": false
+      }
+    ]
+  }
+}

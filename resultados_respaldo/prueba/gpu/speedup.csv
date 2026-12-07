@@ -1,0 +1,5 @@
+teclados,cpu_1_nucleo_ms,cpu_todos_ms,gpu_solo_kernel_ms,gpu_con_copias_ms,speedup_kernel_vs_1_nucleo,speedup_kernel_vs_todos,speedup_con_copias_vs_todos
+100,0.0484,0.0254,0.1323,0.2292,0.3658,0.1920,0.1108
+1000,0.4812,0.0559,0.1367,0.3511,3.5214,0.4087,0.1591
+10000,4.8101,0.4388,0.1402,0.7182,34.3211,3.1309,0.6110
+100000,46.4181,3.5451,1.1167,6.1237,41.5672,3.1746,0.5789

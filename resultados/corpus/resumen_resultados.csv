@@ -40,7 +40,7 @@
 1. Líneas base,"Azar 30 x 1,000,000: máximo",2.04149,esfuerzo,,resultados/azar/resumen.json
 1. Líneas base,"Azar 30 x 1,000,000: Q1",1.958603,esfuerzo,,resultados/azar/resumen.json
 1. Líneas base,"Azar 30 x 1,000,000: Q3",1.993831,esfuerzo,,resultados/azar/resumen.json
-1. Líneas base,Azar: tiempo total,20.066746,segundos,,
+1. Líneas base,Azar: tiempo total,22.331758,segundos,,
 2. Genético base,Configuración,"población 1000, 1000 generaciones, cruce 0.8, mutación 0.1, torneo 3, élites 2",,,resultados/genetico/base/resumen.json
 2. Genético base,Evaluaciones por corrida,999000,evaluaciones,,
 2. Genético base,Corridas,30,corridas,semillas 2000 a 2029,
@@ -54,7 +54,7 @@
 2. Genético base,Mediana contra Colemak,-23.094991,%,,
 2. Genético base,Tasa de éxito,100.0,% de corridas,,
 2. Genético base,¿La mediana cumple el criterio?,sí,,,
-2. Genético base,Tiempo total (30 corridas),19.284396,segundos,,
+2. Genético base,Tiempo total (30 corridas),20.227771,segundos,,
 2. Genético base,Última generación que mejoró (mediana),77,generación,"máximo 168; después ya no mejora (riesgo de diversidad, lámina 13)",
 3. Barrido y reinicio parcial,base: mediana,1.634561,esfuerzo,configuración base,resultados/genetico/barrido.csv
 3. Barrido y reinicio parcial,base: tasa de éxito,100.0,%,,
@@ -84,35 +84,35 @@
 5. GPU (CUDA),GPU,NVIDIA GeForce RTX 4080 SUPER,,,resultados/gpu/comparacion.json
 5. GPU (CUDA),Teclados idénticos GPU vs CPU,"100,000 de 100,000",,con dmul_rn (sin FMA) para que redondee igual que la CPU,
 5. GPU (CUDA),Diferencia máxima GPU vs CPU,0.0,esfuerzo,,
-5. GPU (CUDA),100 teclados: CPU 1 núcleo,0.0482,ms,,resultados/gpu/speedup.csv
-5. GPU (CUDA),100 teclados: CPU 12 núcleos,0.0174,ms,,
-5. GPU (CUDA),100 teclados: GPU solo cálculo,0.1362,ms,,
-5. GPU (CUDA),100 teclados: GPU con copias,0.2185,ms,,
-5. GPU (CUDA),100 teclados: speedup GPU vs 1 núcleo,0.3538,veces,,
-5. GPU (CUDA),100 teclados: speedup GPU vs 12 núcleos,0.1277,veces,solo cálculo; menos de 1 = la CPU gana,
-5. GPU (CUDA),100 teclados: speedup GPU con copias vs 12 núcleos,0.0796,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
-5. GPU (CUDA),"1,000 teclados: CPU 1 núcleo",0.4738,ms,,resultados/gpu/speedup.csv
-5. GPU (CUDA),"1,000 teclados: CPU 12 núcleos",0.0363,ms,,
-5. GPU (CUDA),"1,000 teclados: GPU solo cálculo",0.1334,ms,,
-5. GPU (CUDA),"1,000 teclados: GPU con copias",0.3513,ms,,
-5. GPU (CUDA),"1,000 teclados: speedup GPU vs 1 núcleo",3.5513,veces,,
-5. GPU (CUDA),"1,000 teclados: speedup GPU vs 12 núcleos",0.2721,veces,solo cálculo; menos de 1 = la CPU gana,
-5. GPU (CUDA),"1,000 teclados: speedup GPU con copias vs 12 núcleos",0.1033,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
-5. GPU (CUDA),"10,000 teclados: CPU 1 núcleo",4.7853,ms,,resultados/gpu/speedup.csv
-5. GPU (CUDA),"10,000 teclados: CPU 12 núcleos",0.421,ms,,
-5. GPU (CUDA),"10,000 teclados: GPU solo cálculo",0.1362,ms,,
-5. GPU (CUDA),"10,000 teclados: GPU con copias",0.6741,ms,,
-5. GPU (CUDA),"10,000 teclados: speedup GPU vs 1 núcleo",35.1344,veces,,
-5. GPU (CUDA),"10,000 teclados: speedup GPU vs 12 núcleos",3.091,veces,solo cálculo; menos de 1 = la CPU gana,
-5. GPU (CUDA),"10,000 teclados: speedup GPU con copias vs 12 núcleos",0.6246,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
-5. GPU (CUDA),"100,000 teclados: CPU 1 núcleo",45.6357,ms,,resultados/gpu/speedup.csv
-5. GPU (CUDA),"100,000 teclados: CPU 12 núcleos",2.4394,ms,,
-5. GPU (CUDA),"100,000 teclados: GPU solo cálculo",1.3764,ms,,
-5. GPU (CUDA),"100,000 teclados: GPU con copias",4.737,ms,,
-5. GPU (CUDA),"100,000 teclados: speedup GPU vs 1 núcleo",33.1558,veces,,
-5. GPU (CUDA),"100,000 teclados: speedup GPU vs 12 núcleos",1.7723,veces,solo cálculo; menos de 1 = la CPU gana,
-5. GPU (CUDA),"100,000 teclados: speedup GPU con copias vs 12 núcleos",0.515,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
-5. GPU (CUDA),"Contando las copias, ¿quién gana?","la CPU de 12 núcleos, en todos los tamaños medidos",,"tamaños medidos: 100, 1,000, 10,000, 100,000; GPU con copias entre 0.08x y 0.62x",
+5. GPU (CUDA),100 teclados: CPU 1 núcleo,0.0486,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),100 teclados: CPU 12 núcleos,0.0209,ms,,
+5. GPU (CUDA),100 teclados: GPU solo cálculo,0.1194,ms,,
+5. GPU (CUDA),100 teclados: GPU con copias,0.2257,ms,,
+5. GPU (CUDA),100 teclados: speedup GPU vs 1 núcleo,0.407,veces,,
+5. GPU (CUDA),100 teclados: speedup GPU vs 12 núcleos,0.175,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),100 teclados: speedup GPU con copias vs 12 núcleos,0.0926,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"1,000 teclados: CPU 1 núcleo",0.4774,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"1,000 teclados: CPU 12 núcleos",0.037,ms,,
+5. GPU (CUDA),"1,000 teclados: GPU solo cálculo",0.1346,ms,,
+5. GPU (CUDA),"1,000 teclados: GPU con copias",0.3504,ms,,
+5. GPU (CUDA),"1,000 teclados: speedup GPU vs 1 núcleo",3.5472,veces,,
+5. GPU (CUDA),"1,000 teclados: speedup GPU vs 12 núcleos",0.2749,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"1,000 teclados: speedup GPU con copias vs 12 núcleos",0.1056,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"10,000 teclados: CPU 1 núcleo",4.7999,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"10,000 teclados: CPU 12 núcleos",0.2286,ms,,
+5. GPU (CUDA),"10,000 teclados: GPU solo cálculo",0.1374,ms,,
+5. GPU (CUDA),"10,000 teclados: GPU con copias",0.7036,ms,,
+5. GPU (CUDA),"10,000 teclados: speedup GPU vs 1 núcleo",34.9334,veces,,
+5. GPU (CUDA),"10,000 teclados: speedup GPU vs 12 núcleos",1.6641,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"10,000 teclados: speedup GPU con copias vs 12 núcleos",0.325,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"100,000 teclados: CPU 1 núcleo",45.8178,ms,,resultados/gpu/speedup.csv
+5. GPU (CUDA),"100,000 teclados: CPU 12 núcleos",4.0962,ms,,
+5. GPU (CUDA),"100,000 teclados: GPU solo cálculo",1.0709,ms,,
+5. GPU (CUDA),"100,000 teclados: GPU con copias",5.066,ms,,
+5. GPU (CUDA),"100,000 teclados: speedup GPU vs 1 núcleo",42.7844,veces,,
+5. GPU (CUDA),"100,000 teclados: speedup GPU vs 12 núcleos",3.825,veces,solo cálculo; menos de 1 = la CPU gana,
+5. GPU (CUDA),"100,000 teclados: speedup GPU con copias vs 12 núcleos",0.8086,veces,contando mandar y traer datos; menos de 1 = la CPU gana,
+5. GPU (CUDA),"Contando las copias, ¿quién gana?","la CPU de 12 núcleos, en todos los tamaños medidos",,"tamaños medidos: 100, 1,000, 10,000, 100,000; GPU con copias entre 0.09x y 0.81x",
 6. Pruebas estadísticas,Genético vs azar: Mann-Whitney U,0.0,,un lado: genético < azar,resultados/estadistica.json
 6. Pruebas estadísticas,Genético vs azar: p,1.5e-11,,significativo,
 6. Pruebas estadísticas,Genético vs QWERTY: corridas por debajo,30,de 30,,

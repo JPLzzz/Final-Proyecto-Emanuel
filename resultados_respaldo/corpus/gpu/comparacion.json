@@ -1,0 +1,11 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "teclados_comparados": 100000,
+  "identicos_cpu_gpu": 100000,
+  "diferencia_maxima": 0.0,
+  "diferencia_relativa_maxima": 0.0,
+  "identicos_vs_funcion_original_de_1000": 1000,
+  "mismo_mejor_teclado": true,
+  "hilos_por_bloque": 128,
+  "precision": "float64"
+}
