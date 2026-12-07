@@ -1,0 +1,9 @@
+{
+  "filtros_regla_7": false,
+  "grupos": [
+    "prueba"
+  ],
+  "textos": 3,
+  "combinacion": "promedio con el mismo peso de las frecuencias relativas de cada grupo",
+  "aviso": null
+}

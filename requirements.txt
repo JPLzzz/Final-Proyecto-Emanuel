@@ -1,0 +1,10 @@
+numpy
+numba
+numba-cuda[cu12]
+scipy
+matplotlib
+openpyxl
+pymupdf
+requests
+beautifulsoup4
+python-pptx

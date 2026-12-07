@@ -1,0 +1,10 @@
+{
+  "filtros_regla_7": true,
+  "grupos": [
+    "academico",
+    "informal"
+  ],
+  "textos": 48,
+  "combinacion": "promedio con el mismo peso de las frecuencias relativas de cada grupo",
+  "aviso": null
+}

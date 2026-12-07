@@ -1,0 +1,102 @@
+{
+  "n_genetico": 30,
+  "n_azar": 30,
+  "alfa": 0.05,
+  "genetico_vs_azar": {
+    "prueba": "Mann-Whitney U (un lado: genético < azar)",
+    "U": 0.0,
+    "p": 1.508037659945461e-11,
+    "mediana_genetico": 1.6164775958812956,
+    "mediana_azar": 1.97453378245,
+    "significativo": true
+  },
+  "genetico_vs_fijos": {
+    "QWERTY": {
+      "valor": 2.8298260386136116,
+      "corridas_por_debajo": 30,
+      "pct_vs_valor_mediana": -42.87713895398176,
+      "wilcoxon_W": 0.0,
+      "wilcoxon_p": 8.661081165720568e-07,
+      "signos_p": 9.313225746154785e-10,
+      "significativo": true
+    },
+    "Dvorak": {
+      "valor": 1.9213713077336556,
+      "corridas_por_debajo": 30,
+      "pct_vs_valor_mediana": -15.86854714781788,
+      "wilcoxon_W": 0.0,
+      "wilcoxon_p": 8.661081165720568e-07,
+      "signos_p": 9.313225746154785e-10,
+      "significativo": true
+    },
+    "Colemak": {
+      "valor": 2.087276726142348,
+      "corridas_por_debajo": 30,
+      "pct_vs_valor_mediana": -22.55566424731672,
+      "wilcoxon_W": 0.0,
+      "wilcoxon_p": 8.661081165720568e-07,
+      "signos_p": 9.313225746154785e-10,
+      "significativo": true
+    },
+    "80% de QWERTY": {
+      "valor": 2.263860830890889,
+      "corridas_por_debajo": 30,
+      "pct_vs_valor_mediana": -28.596423692477213,
+      "wilcoxon_W": 0.0,
+      "wilcoxon_p": 8.661081165720568e-07,
+      "signos_p": 9.313225746154785e-10,
+      "significativo": true
+    }
+  },
+  "configuraciones_vs_base": {
+    "cruce_100": {
+      "mediana": 1.613384377292944,
+      "mediana_base": 1.6164775958812956,
+      "U": 295.0,
+      "p": 0.022324739120679143,
+      "significativo": true
+    },
+    "cruce_60": {
+      "mediana": 1.6176108236818276,
+      "mediana_base": 1.6164775958812956,
+      "U": 498.0,
+      "p": 0.48248040103037126,
+      "significativo": false
+    },
+    "mutacion_05": {
+      "mediana": 1.6148716344107394,
+      "mediana_base": 1.6164775958812956,
+      "U": 345.0,
+      "p": 0.12226465609463004,
+      "significativo": false
+    },
+    "mutacion_20": {
+      "mediana": 1.6118560701224256,
+      "mediana_base": 1.6164775958812956,
+      "U": 286.5,
+      "p": 0.015941015866249485,
+      "significativo": true
+    },
+    "reinicio_parcial": {
+      "mediana": 1.6163370782511617,
+      "mediana_base": 1.6164775958812956,
+      "U": 438.0,
+      "p": 0.8648932835531973,
+      "significativo": false
+    },
+    "torneo_2": {
+      "mediana": 1.6140241514550389,
+      "mediana_base": 1.6164775958812956,
+      "U": 352.5,
+      "p": 0.15147856754479208,
+      "significativo": false
+    },
+    "torneo_5": {
+      "mediana": 1.6160099963808365,
+      "mediana_base": 1.6164775958812956,
+      "U": 451.5,
+      "p": 0.988203345531604,
+      "significativo": false
+    }
+  }
+}

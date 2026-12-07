@@ -1,0 +1,1074 @@
+{
+	"schema_version": 2,
+	"library": "corpora",
+	"resource_version": "v2",
+	"manifest_version": 1,
+	"entries": [
+		{
+			"path": "00_Demos/Alice_Adventures.db",
+			"size": 7847936,
+			"version": 1,
+			"metadata": {}
+		},
+		{
+			"path": "BASE/BASE.db",
+			"size": 183902208,
+			"metadata": {}
+		},
+		{
+			"path": "BASE/Subcorpora/BASE_AH.db",
+			"size": 47378432,
+			"metadata": {}
+		},
+		{
+			"path": "BASE/Subcorpora/BASE_LS.db",
+			"size": 48435200,
+			"metadata": {}
+		},
+		{
+			"path": "BASE/Subcorpora/BASE_PS.db",
+			"size": 36958208,
+			"metadata": {}
+		},
+		{
+			"path": "BASE/Subcorpora/BASE_SS.db",
+			"size": 48939008,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/BAWE.db",
+			"size": 826421248,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/Subcorpora/BAWE_AH.db",
+			"size": 218337280,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/Subcorpora/BAWE_LS.db",
+			"size": 169795584,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/Subcorpora/BAWE_PS.db",
+			"size": 162770944,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/Subcorpora/BAWE_SS.db",
+			"size": 262545408,
+			"metadata": {}
+		},
+		{
+			"path": "BAWE/Subcorpora/BAWE_Unknown.db",
+			"size": 413696,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/1931_BLOB.db",
+			"size": 123670528,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_A_press_reportage.db",
+			"size": 10964992,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_B_press_editorial.db",
+			"size": 6524928,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_C_press_reviews.db",
+			"size": 4251648,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_D_religion.db",
+			"size": 4079616,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_E_skills_and_hobbies.db",
+			"size": 9158656,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_F_popular_lore.db",
+			"size": 10764288,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_G_belles_lettres.db",
+			"size": 18722816,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_H_misc.db",
+			"size": 7127040,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_J_learned.db",
+			"size": 19107840,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_K_fiction_general.db",
+			"size": 7245824,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_L_fiction_mystery.db",
+			"size": 5931008,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_M_fiction_science.db",
+			"size": 1511424,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_N_fiction_adventure_and_western.db",
+			"size": 7221248,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_P_romance.db",
+			"size": 7262208,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1931_BLOB/Subcorpora/BLOB_R_humor.db",
+			"size": 2252800,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/1961_Brown.db",
+			"size": 125988864,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_A_press_reportage.db",
+			"size": 11198464,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_B_press_editorial.db",
+			"size": 6762496,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_C_press_reviews.db",
+			"size": 4472832,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_D_religion.db",
+			"size": 4149248,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_E_skills_and_hobbies.db",
+			"size": 8998912,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_F_popular_lore.db",
+			"size": 11849728,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_G_belles_lettres.db",
+			"size": 18341888,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_H_misc.db",
+			"size": 7630848,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_J_learned.db",
+			"size": 19636224,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_K_fiction_general.db",
+			"size": 7155712,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_L_fiction_mystery.db",
+			"size": 5963776,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_M_fiction_science.db",
+			"size": 1556480,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_N_fiction_adventure_and_western.db",
+			"size": 7274496,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_P_romance.db",
+			"size": 7307264,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_Brown/Subcorpora/Brown_R_humor.db",
+			"size": 2330624,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/1961_LOB.db",
+			"size": 120520704,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_A_press_reportage.db",
+			"size": 10694656,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_B_press_editorial.db",
+			"size": 6385664,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_C_press_reviews.db",
+			"size": 4177920,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_D_religion.db",
+			"size": 3985408,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_E_skills_and_hobbies.db",
+			"size": 9019392,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_F_popular_lore.db",
+			"size": 10555392,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_G_belles_lettres.db",
+			"size": 18251776,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_H_misc.db",
+			"size": 7032832,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_J_learned.db",
+			"size": 18509824,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_K_fiction_general.db",
+			"size": 6938624,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_L_fiction_mystery.db",
+			"size": 5754880,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_M_fiction_science.db",
+			"size": 1503232,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_N_fiction_adventure_and_western.db",
+			"size": 6995968,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_P_romance.db",
+			"size": 6914048,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1961_LOB/Subcorpora/LOB_R_humor.db",
+			"size": 2207744,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/1991_FLOB.db",
+			"size": 121458688,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_A_press_reportage.db",
+			"size": 10620928,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_B_press_editorial.db",
+			"size": 6508544,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_C_press_reviews.db",
+			"size": 4259840,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_D_religion.db",
+			"size": 4071424,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_E_skills_and_hobbies.db",
+			"size": 9195520,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_F_popular_lore.db",
+			"size": 10596352,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_G_belles_lettres.db",
+			"size": 18518016,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_H_misc.db",
+			"size": 7151616,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_J_learned.db",
+			"size": 18657280,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_K_fiction_general.db",
+			"size": 7073792,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_L_fiction_mystery.db",
+			"size": 5836800,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_M_fiction_science.db",
+			"size": 1519616,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_N_fiction_adventure_and_western.db",
+			"size": 7028736,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_P_romance.db",
+			"size": 6967296,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1991_FLOB/Subcorpora/FLOB_R_humor.db",
+			"size": 2252800,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/1992_Frown.db",
+			"size": 123658240,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_A_press_reportage.db",
+			"size": 10780672,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_B_press_editorial.db",
+			"size": 6615040,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_C_press_reviews.db",
+			"size": 4313088,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_D_religion.db",
+			"size": 4124672,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_E_skills_and_hobbies.db",
+			"size": 8982528,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_F_popular_lore.db",
+			"size": 11849728,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_G_belles_lettres.db",
+			"size": 18227200,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_H_misc.db",
+			"size": 7385088,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_J_learned.db",
+			"size": 19652608,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_K_fiction_general.db",
+			"size": 7036928,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_L_fiction_mystery.db",
+			"size": 5824512,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_M_fiction_science.db",
+			"size": 1499136,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_N_fiction_adventure_and_western.db",
+			"size": 6963200,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_P_romance.db",
+			"size": 7012352,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/1992_Frown/Subcorpora/Frown_R_humor.db",
+			"size": 2154496,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/2006_AmE06.db",
+			"size": 129007616,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_A_press_reportage.db",
+			"size": 11100160,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_B_press_editorial.db",
+			"size": 6701056,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_C_press_reviews.db",
+			"size": 4362240,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_D_religion.db",
+			"size": 4354048,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_E_skills_and_hobbies.db",
+			"size": 9195520,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_F_popular_lore.db",
+			"size": 12152832,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_G_belles_lettres.db",
+			"size": 18788352,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_H_misc.db",
+			"size": 7708672,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_J_learned.db",
+			"size": 20684800,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_K_fiction_general.db",
+			"size": 7340032,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_L_fiction_mystery.db",
+			"size": 6332416,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_M_fiction_science.db",
+			"size": 1540096,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_N_fiction_adventure_and_western.db",
+			"size": 7507968,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_P_romance.db",
+			"size": 7598080,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_AmE06/Subcorpora/AmE06_R_humor.db",
+			"size": 2326528,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/2006_BE06.db",
+			"size": 127213568,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_A_press_reportage.db",
+			"size": 10854400,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_B_press_editorial.db",
+			"size": 6643712,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_C_press_reviews.db",
+			"size": 4431872,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_D_religion.db",
+			"size": 4239360,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_E_skills_and_hobbies.db",
+			"size": 9535488,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_F_popular_lore.db",
+			"size": 10801152,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_G_belles_lettres.db",
+			"size": 19165184,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_H_misc.db",
+			"size": 7352320,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_J_learned.db",
+			"size": 20434944,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_K_fiction_general.db",
+			"size": 7225344,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_L_fiction_mystery.db",
+			"size": 6340608,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_M_fiction_science.db",
+			"size": 1581056,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_N_fiction_adventure_and_western.db",
+			"size": 7352320,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_P_romance.db",
+			"size": 7307264,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2006_BE06/Subcorpora/BE06_R_humor.db",
+			"size": 2310144,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/2009_CLOB.db",
+			"size": 125292544,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_A_press_reportage.db",
+			"size": 10846208,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_B_press_editorial.db",
+			"size": 6598656,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_C_press_reviews.db",
+			"size": 4276224,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_D_religion.db",
+			"size": 4190208,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_E_skills_and_hobbies.db",
+			"size": 8781824,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_F_popular_lore.db",
+			"size": 12062720,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_G_belles_lettres.db",
+			"size": 18481152,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_H_misc.db",
+			"size": 7204864,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_J_learned.db",
+			"size": 19718144,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_K_fiction_general.db",
+			"size": 7254016,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_L_fiction_mystery.db",
+			"size": 6025216,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_M_fiction_science.db",
+			"size": 1544192,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_N_fiction_adventure_and_western.db",
+			"size": 7340032,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_P_romance.db",
+			"size": 7331840,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_CLOB/Subcorpora/CLOB_R_humor.db",
+			"size": 2273280,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/2009_Crown.db",
+			"size": 126251008,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_A_press_reportage.db",
+			"size": 11018240,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_B_press_editorial.db",
+			"size": 6676480,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_C_press_reviews.db",
+			"size": 4354048,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_D_religion.db",
+			"size": 4186112,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_E_skills_and_hobbies.db",
+			"size": 8929280,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_F_popular_lore.db",
+			"size": 12013568,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_G_belles_lettres.db",
+			"size": 18583552,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_H_misc.db",
+			"size": 7385088,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_J_learned.db",
+			"size": 19763200,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_K_fiction_general.db",
+			"size": 7204864,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_L_fiction_mystery.db",
+			"size": 6057984,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_M_fiction_science.db",
+			"size": 1531904,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_N_fiction_adventure_and_western.db",
+			"size": 7409664,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_P_romance.db",
+			"size": 7438336,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2009_Crown/Subcorpora/Crown_R_humor.db",
+			"size": 2318336,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/2021_BE21.db",
+			"size": 125714432,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_A_press_reportage.db",
+			"size": 10842112,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_B_press_editorial.db",
+			"size": 6594560,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_C_press_reviews.db",
+			"size": 4300800,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_D_religion.db",
+			"size": 4149248,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_E_skills_and_hobbies.db",
+			"size": 9515008,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_F_popular_lore.db",
+			"size": 10850304,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_G_belles_lettres.db",
+			"size": 18960384,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_H_misc.db",
+			"size": 7258112,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_J_learned.db",
+			"size": 19980288,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_K_fiction_general.db",
+			"size": 7262208,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_L_fiction_mystery.db",
+			"size": 6139904,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_M_fiction_science.db",
+			"size": 1548288,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_N_fiction_adventure_and_western.db",
+			"size": 7192576,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_P_romance.db",
+			"size": 7303168,
+			"metadata": {}
+		},
+		{
+			"path": "Brown_and_LOB_Family/2021_BE21/Subcorpora/BE21_R_humor.db",
+			"size": 2269184,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Elsevier_OA_CC_BY_Baby.db",
+			"size": 1855086592,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Subcorpora/Elsevier_OA_CC_BY_Baby_HS.db",
+			"size": 282411008,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Subcorpora/Elsevier_OA_CC_BY_Baby_LS.db",
+			"size": 600088576,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Subcorpora/Elsevier_OA_CC_BY_Baby_Multi.db",
+			"size": 3112960,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Subcorpora/Elsevier_OA_CC_BY_Baby_PS.db",
+			"size": 681926656,
+			"metadata": {}
+		},
+		{
+			"path": "Elsevier_OA_CC_BY_Baby/Subcorpora/Elsevier_OA_CC_BY_Baby_SSH.db",
+			"size": 283926528,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/ICNALE.db",
+			"size": 316788736,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/Subcorpora/ICNALE_EE_Edited_Essays_Edit.db",
+			"size": 17629184,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/Subcorpora/ICNALE_EE_Edited_Essays_Original.db",
+			"size": 17641472,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/Subcorpora/ICNALE_SD_Spoken_Dialogues.db",
+			"size": 101613568,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/Subcorpora/ICNALE_SM_Spoken_Monologues.db",
+			"size": 58220544,
+			"metadata": {}
+		},
+		{
+			"path": "ICNALE/Subcorpora/ICNALE_WE_Written_Essays.db",
+			"size": 154943488,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/MICASE.db",
+			"size": 216870912,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/Subcorpora/MICASE_BS.db",
+			"size": 42881024,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/Subcorpora/MICASE_HA.db",
+			"size": 54599680,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/Subcorpora/MICASE_NA.db",
+			"size": 19927040,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/Subcorpora/MICASE_PS.db",
+			"size": 45457408,
+			"metadata": {}
+		},
+		{
+			"path": "MICASE/Subcorpora/MICASE_SS.db",
+			"size": 52580352,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/MICUSP.db",
+			"size": 259395584,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_bio.db",
+			"size": 17043456,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_civenveng.db",
+			"size": 9555968,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_classical.db",
+			"size": 4620288,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_econ.db",
+			"size": 7610368,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_edu.db",
+			"size": 14389248,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_eng.db",
+			"size": 26415104,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_hist.db",
+			"size": 10715136,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_indopeng.db",
+			"size": 12312576,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_ling.db",
+			"size": 15618048,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_mecheng.db",
+			"size": 10592256,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_natres.db",
+			"size": 16105472,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_nurs.db",
+			"size": 16617472,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_phil.db",
+			"size": 12353536,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_physics.db",
+			"size": 3899392,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_polisci.db",
+			"size": 20369408,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_psych.db",
+			"size": 32858112,
+			"metadata": {}
+		},
+		{
+			"path": "MICUSP/Subcorpora/MICUSP_soc.db",
+			"size": 22142976,
+			"metadata": {}
+		},
+		{
+			"path": "Shakespeare_Complete/Shakespeare_Complete.db",
+			"size": 123023360,
+			"metadata": {}
+		},
+		{
+			"path": "Shakespeare_Complete/Subcorpora/Shakespeare_Comedy.db",
+			"size": 48959488,
+			"metadata": {}
+		},
+		{
+			"path": "Shakespeare_Complete/Subcorpora/Shakespeare_History.db",
+			"size": 33423360,
+			"metadata": {}
+		},
+		{
+			"path": "Shakespeare_Complete/Subcorpora/Shakespeare_Poetry.db",
+			"size": 6639616,
+			"metadata": {}
+		},
+		{
+			"path": "Shakespeare_Complete/Subcorpora/Shakespeare_Tragedy.db",
+			"size": 32915456,
+			"metadata": {}
+		}
+	]
+}

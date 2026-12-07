@@ -1,0 +1,10 @@
+{
+  "criterio": "mediana de 30 corridas por debajo de Dvorak y de Colemak, y al menos 20% menos que QWERTY",
+  "qwerty": 2.81083635194297,
+  "dvorak_mejor": 1.9482806691935775,
+  "dvorak_variante": "ÑVZW",
+  "colemak": 2.125428866745188,
+  "umbral_20pct_qwerty": 2.248669081554376,
+  "umbral_final": 1.9482806691935775,
+  "validacion_modelo_qwerty_peor_que_ambos": true
+}

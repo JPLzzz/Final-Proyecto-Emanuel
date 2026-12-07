@@ -1,0 +1,4 @@
+archivo,mitad,anio,periodo,palabras_crudas,palabras_contadas,letras,pares,pct_digitos,eszett,ligaduras,guion_suave,guiones_unidos,titulos_espaciados,parrafos_referencias,renglones_tabla,renglones_repetidos,renglones_ingles,renglones_nota_cita,letras_faltantes
+MEX_2006_ACA_E_001.txt,prueba,2006,2000-2009,69661,47412,253612,206200,16.75,2421,499,210,64,23,15,32606,5718,1,0,
+MEX_2014_LIT_B_001.txt,prueba,2014,2010-2019,1586,1551,6913,5362,0.58,0,0,0,33,0,0,14,0,0,0,KW
+MEX_2021_ACA_E_001.txt,prueba,2021,2020-2026,101462,89133,472153,383020,1.87,0,0,0,2432,0,538,424,11,74,108,
